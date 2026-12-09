@@ -1,0 +1,6 @@
+Maya: We need to finish the customer dashboard this sprint.
+Arjun: I will complete the API integration by Thursday.
+Maya: I will prepare the API tests by Friday.
+Team: We agreed to release the beta next week, provided the integration tests pass.
+Arjun: The analytics endpoint is still blocked because the staging data is missing.
+Maya: Who can confirm when the staging data will be ready? We do not have an owner yet.
