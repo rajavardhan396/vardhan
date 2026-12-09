@@ -2,7 +2,7 @@
 
 An Agentic AI capstone that helps software and service businesses answer product questions, draft customer email replies, and convert client meetings into scopes of work.
 
-> **Status:** Initial project scaffold. Core workflows, model evaluations, and integrations still need implementation and verification.
+> **Status:** This repository also includes two independent, runnable LLM portfolio demos under `projects/`. The original AI Tech Consultant capstone area remains a separate scaffold.
 
 ## Architecture
 
@@ -59,3 +59,12 @@ Each task will have its own dependency file and environment. Once implementation
 ## Reference
 
 Built from the BusinessLabs / Anthropic Applied AI Dev/Engineer capstone brief (October 2026).
+
+## Runnable LLM portfolio projects
+
+These two demos are implemented as separate applications with their own setup instructions:
+
+1. **[Customer Support RAG Agent](projects/customer-support-rag-agent/README.md)** — PDF/TXT ingestion, OpenAI embeddings, cosine-similarity retrieval, grounded answers and source filenames. Main module: `projects/customer-support-rag-agent/app.py`.
+2. **[AI Meeting Intelligence Agent](projects/meeting-intelligence-agent/README.md)** — transcript analysis that extracts summaries, decisions, action items, owners, due dates, risks and open questions as validated JSON. Main module: `projects/meeting-intelligence-agent/app.py`.
+
+See the [LLM projects index](projects/README.md) for both applications.
